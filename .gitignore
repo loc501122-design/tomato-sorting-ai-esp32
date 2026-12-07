@@ -26,3 +26,8 @@ desktop.ini
 # Logs & temporary files
 *.log
 ~$*.docx
+
+# PlatformIO & C/C++ build artifacts
+.pio/
+.cache/
+compile_commands.json
